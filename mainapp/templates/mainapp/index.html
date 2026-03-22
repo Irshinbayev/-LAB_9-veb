@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Иршинбаев Дамир - Портфолио</title>
+  <link rel="stylesheet" href="{% static 'mainapp/css/style.css' %}">
+</head>
+<body>
+<div class="container">
+  <nav>
+    <a href="{% url 'home' %}" class="active">Басты</a>
+    <a href="{% url 'about' %}">Өзі туралы</a>
+    <a href="{% url 'project_detail' 1 %}">Жобалар</a> <a href="{% url 'contact' %}">Байланыс</a>
+  </nav>
+  <div class="card">
+    <div class="hero">
+      <div>
+        <h1>Иршинбаев Дамир | Портфолио</h1>
+        <p>Компьютерлік инженерия мамандығының 3-курс студенті. Алматы қаласында білім ала отырып, инновациялық шешімдер мен сапалы бағдарламалық өнімдер жасауға ұмтыламын...</p>
+        <a href="/about/" class="btn">Көбірек</a>
+      </div>
+      <div class="img"><img src="{% static 'mainapp/images/LogoKAZNU.png' %}" alt=" "></div>
+    </div>
+  </div>
+  <section>
+    <h2>Мен туралы ақпарат</h2>
+    <p>Мен Әл-Фараби атындағы Қазақ ұлттық университетінің, Ақпараттық технологиялар факультетінде білім аламын. Мамандығым — Компьютерлік инженерия.</p>
+    <p>Бағдарламалау әлеміне деген қызығушылығым технологияның қалай жұмыс істейтінін түсінуден басталды. Бүгінде мен тек код жазып қана қоймай, пайдаланушыға ыңғайлы, эстетикалық тұрғыдан таза және техникалық мінсіз цифрлық өнімдерді құрастыруға машықтанып жүрмін.</p>
+    <p><strong>Менің негізгі фокусым:</strong></p>
+    <p>• Жүйелік архитектураны зерттеу;</p>
+    <p>• Тиімді алгоритмдер құру;</p>
+    <p>• Заманауи IT шешімдерді өмірге енгізу.</p>
+  </section>
+</div>
+
+<script src="{% static 'mainapp/js/data.js' %}"></script>
+<script src="{% static 'mainapp/js/main.js' %}"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+  {% load static %}
+  <!DOCTYPE html>
+  <html lang="kk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Өзім туралы | Дамир Портфолио</title>
+    <link rel="stylesheet" href="{% static 'mainapp/css/style.css' %}">
+  </head>
+  <body>
+  <div class="container">
+  <nav>
+    <a href="{% url 'home' %}">Басты</a>
+    <a href="{% url 'about' %}" class="active">Өзі туралы</a>
+    <a href="{% url 'project_detail' 1 %}">Жобалар</a>
+    <a href="{% url 'contact' %}">Байланыс</a>
+  </nav>
+  <section>
+    <h3><strong>🎓 Білімім</strong></h3>
+    <div style="background: #f9f9f9; padding: 20px; border-radius: 10px; margin-top: 20px;">
+      <p><strong>🏢 Университет:</strong> Әл-Фараби атындағы ҚазҰУ</p>
+      <p><strong>🔬 Факультет:</strong> Ақпараттық технологиялар</p>
+      <p><strong>💻 Мамандық:</strong> Компьютерлік инженерия</p>
+      <p><strong>📚 Курс:</strong> 3-курс студенті</p>
+    </div>
+  </section>
+    <section>
+      <p>Сәлем! Веб-разработка мен веб-дизайнға қызығушылығы бар студентпін. Қазіргі уақытта HTML, CSS және JavaScript дағдыларымды жетілдіріп жатырмын..</p>
+    </section>
+  </div>
+
+  <script src="{% static 'mainapp/js/data.js' %}"></script>
+  <script src="{% static 'mainapp/js/main.js' %}"></script>
+  </body>
+  </html>

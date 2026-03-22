@@ -1,0 +1,32 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Байланыс | Дамир Портфолио</title>
+  <link rel="stylesheet" href="{% static 'mainapp/css/style.css' %}">
+</head>
+<body>
+<div class="container">
+ <nav>
+    <a href="{% url 'home' %}">Басты</a>
+    <a href="{% url 'about' %}">Өзі туралы</a>
+    <a href="{% url 'project_detail' 1 %}">Жобалар</a>
+    <a href="{% url 'contact' %}" class="active">Байланыс</a>
+  </nav>
+  <section>
+    <h2>Менімен байланысқа түсіңіз</h2>
+    <p>«Сұрақтарыңыз немесе ұсыныстарыңыз болса, төмендегі форманы толтыру немесе тікелей әлеуметтік желілер арқылы хабарласуыңызға болады.»</p>
+    <div class="social-links" id="contacts-container"></div>
+  </section>
+  <section>
+    <h2>Басқа ақпарат</h2>
+    <p>Орналасқан жері: Алматы, Қазақстан.</p>
+  </section>
+</div>
+
+<script src="{% static 'mainapp/js/data.js' %}"></script>
+<script src="{% static 'mainapp/js/main.js' %}"></script>
+</body>
+</html>

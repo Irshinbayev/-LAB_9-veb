@@ -1,0 +1,43 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Жобалар | Дамир Портфолио</title>
+  <link rel="stylesheet" href="{% static 'mainapp/css/style.css' %}">
+</head>
+<body>
+<div class="container">
+  <nav>
+    <a href="{% url 'home' %}">Басты</a>
+    <a href="{% url 'about' %}">Өзі туралы</a>
+    <a href="{% url 'project_detail' 1 %}" class="active">Жобалар</a>
+    <a href="{% url 'contact' %}">Байланыс</a>
+  </nav>
+  <section>
+    <h2>🚀 Менің жобаларым</h2>
+    <div class="projects-grid" id="projects-container"></div>
+  </section>
+
+  <section>
+    <h2>🛠 Дағдылар мен технологиялар</h2>
+    
+    <h3>💻 Бағдарламалау тілдері</h3>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 20px;">
+      <div>
+        <h3 style="text-align: left; font-size: 18px;">✅ Негізгі</h3>
+        <div class="skills-section" id="main-skills-container"></div>
+      </div>
+      <div>
+        <h3 style="text-align: left; font-size: 18px;">⏳ Үйрену үстінде</h3>
+        <div class="skills-section" id="learning-skills-container"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script src="{% static 'mainapp/js/data.js' %}"></script>
+<script src="{% static 'mainapp/js/main.js' %}"></script>
+</body>
+</html>
